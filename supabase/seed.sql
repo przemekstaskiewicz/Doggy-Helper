@@ -1,0 +1,12 @@
+-- Dane początkowe dla lokalnego środowiska deweloperskiego.
+-- Uruchamiane automatycznie przez `npm run db:reset`, po wszystkich migracjach.
+--
+-- Etap 0 nie ma jeszcze żadnych tabel — pierwsze migracje powstają na etapie 1
+-- (profiles) i etapie 2 (dogs, dog_members).
+--
+-- Zasady:
+--   * wyłącznie środowisko lokalne, nigdy development ani production,
+--   * dane muszą dać się odtworzyć w całości — plik jest wykonywany od zera,
+--   * konta testowe zakładaj przez Supabase Auth, nie przez `insert` do `auth.users`.
+
+-- (celowo pusty)

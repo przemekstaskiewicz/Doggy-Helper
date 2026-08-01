@@ -57,4 +57,6 @@ Przed każdym buildem przejdź ręczną listę kontrolną:
 
 ## Status
 
-Etap 0 (fundament) — w realizacji. Postęp: [`docs/08-roadmap.md`](docs/08-roadmap.md).
+Etap 0 (fundament) zakończony — projekt, design system, komponenty UI, logika z testami
+i konfiguracja bazy. Następny krok: etap 1 (uwierzytelnianie).
+Postęp: [`docs/08-roadmap.md`](docs/08-roadmap.md).

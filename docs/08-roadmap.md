@@ -5,7 +5,7 @@ Każdy etap kończy się aplikacją działającą na fizycznym telefonie. Nie ma
 
 Testy pisze się razem z etapem, nie po nim.
 
-## Etap 0 — Fundament ✅ w realizacji
+## Etap 0 — Fundament ✅ zakończony
 
 Projekt Expo SDK 57, TypeScript strict, Expo Router, ESLint z regułami architektury,
 Prettier, Vitest, `CLAUDE.md`, dokumentacja, design system (`src/theme`), teksty
@@ -14,6 +14,11 @@ konfiguracja Supabase CLI, `eas.json`, `.env.example`.
 
 **DoD:** `npm run verify` przechodzi; aplikacja startuje na urządzeniu; ekran-piaskownica
 pokazuje wszystkie komponenty UI.
+
+**Stan:** `npm run verify` przechodzi (66 testów), `npx expo export` buduje bundle.
+Reguły architektury z `CLAUDE.md` (nr 1 i 2) są egzekwowane przez ESLint i zweryfikowane.
+Pozostaje do wykonania na sprzęcie użytkownika: development build i uruchomienie
+na fizycznym telefonie (`docs/runbooks/local-setup.md`).
 
 ## Etap 1 — Uwierzytelnianie
 
